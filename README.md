@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Ghiday 👋
 
-<!--
-**Ghiday/Ghiday** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a web developer from the Netherlands, working my way into back-end development and DevOps.
 
-Here are some ideas to get you started:
+- 🔭 I'm currently working on websites for clients
+- 🌱 I'm currently learning back-end development with the Scrimba Backend Developer Path (Node.js and SQL sections done)
+- ⚡ Fun fact: I worked in kitchens before I switched to tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+
+**Back end:** JavaScript, Node.js, SQL
+
+**Front end:** HTML, CSS, JavaScript
+
+**Client work:** WordPress, Elementor Pro
+
+**Tools:** Git, GitHub
+
+## Where I'm heading: DevOps
+
+My favourite part of fixing a bug is finding out why it doesn't work. That's what draws me to DevOps, together with the idea of automating work so nobody has to do it by hand twice.
+
+I'm at the start of this, and I'm learning about the IT side from someone who already works in it.
+
+My route so far:
+
+- [x] JavaScript and Node.js basics
+- [x] SQL basics
+- [ ] Python
+- [ ] Linux, Docker and CI/CD
